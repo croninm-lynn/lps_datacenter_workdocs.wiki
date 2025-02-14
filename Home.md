@@ -6,7 +6,7 @@ A **RACI chart** (Responsible, Accountable, Consulted, Informed) is a structured
 
 |  Role |  Server Maintenance |  Network Security |  Backup & Recovery |  Compliance Checks |  
 | ---- | ---- | ---- | ---- | ----  |
-|  **Dir of Computer Implementationr** |  A |  C |  I |  R |  
+|  **Dir of Computer Implementation** |  A |  C |  I |  R |  
 |  **Database Manager** |  R |  I |  A |  C |  
 |  **Assistant Database Manager** |  I |  R |  C |  A |  
 |  **Principal Computer Operator** |  I |  C |  I |  R | 

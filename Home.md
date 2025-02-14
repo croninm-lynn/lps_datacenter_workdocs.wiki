@@ -2,14 +2,15 @@
 
 A **RACI chart** (Responsible, Accountable, Consulted, Informed) is a structured way to define **who does what** in your data center operations. It clarifies roles and prevents confusion.
 
-#### **Example RACI Table**
+#### **Data RACI Table**
 
 |  Role |  Server Maintenance |  Network Security |  Backup & Recovery |  Compliance Checks |  
 | ---- | ---- | ---- | ---- | ----  |
-|  **IT Manager** |  A |  C |  I |  R |  
-|  **System Admin** |  R |  I |  A |  C |  
-|  **Network Engineer** |  I |  R |  C |  A |  
-|  **Compliance Officer** |  I |  C |  I |  R | 
+|  **Dir of Computer Implementationr** |  A |  C |  I |  R |  
+|  **Database Manager** |  R |  I |  A |  C |  
+|  **Assistant Database Manager** |  I |  R |  C |  A |  
+|  **Principal Computer Operator** |  I |  C |  I |  R | 
+|  **Special Projects Manager** |  I |  C |  I |  R | 
 
 **Key:**
 
